@@ -1,0 +1,1 @@
+Easy LeetCode Problem in which the program returns "Fizz" if a number in array is divisible by 3, "Buzz" if it divisible by 5, and "FizzBuzz" if it is divisible by both 5 and 3.
